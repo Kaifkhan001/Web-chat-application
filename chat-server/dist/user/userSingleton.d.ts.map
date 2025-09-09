@@ -1,0 +1,1 @@
+{"version":3,"file":"userSingleton.d.ts","sourceRoot":"","sources":["../../src/user/userSingleton.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAE,MAAM,kBAAkB,CAAC;AAE/C,qBAAa,aAAa;IACxB,OAAO,CAAC,MAAM,CAAC,QAAQ,CAAc;IAErC,OAAO;IAEP,MAAM,CAAC,WAAW,IAAI,WAAW;CAMlC"}
