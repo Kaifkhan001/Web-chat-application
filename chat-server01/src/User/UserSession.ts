@@ -14,7 +14,7 @@ export class UserSession {
 
         socket.on("pong", () => { this.isAlive = true });
     }
-send(payload: unknown){
+send(payload: string){
         console.log("Sending message to user:- ", payload);
         console.log("is the server open:- ", this.socket.readyState);
       safeSend(this.socket, payload);

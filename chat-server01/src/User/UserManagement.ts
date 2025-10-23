@@ -40,8 +40,8 @@ export class UserManagement {
     }
 
     getSessionByUser(userId: UserId): UserSession[] {
-        console.log("Looking up sessions for userId:", JSON.stringify(userId));
-    console.log("Available userIds in map:", [...this.byUserId.keys()].map(k => JSON.stringify(k)));
+    console.log("Looking up sessions for userId:", userId);
+    console.log("Available userIds in map:", [...this.byUserId.keys()].map(k => k));
 
         const ids = this.byUserId.get(userId);
         if(!ids) return [];
@@ -49,7 +49,7 @@ export class UserManagement {
    }
 
    isOnline(userId: UserId){
-    return this.byUserId.get(userId) ?? null;
+    return this.byUserId.has(userId);
    }
 
    onlineCount(){
@@ -64,7 +64,7 @@ export class UserManagement {
     return this.byConn;
    }
 
-   sendToUser(userId: UserId, payload: unknown){
+   sendToUser(userId: UserId, payload: string){
     for (const s of this.getSessionByUser(userId)) s.send(payload);
    }
     

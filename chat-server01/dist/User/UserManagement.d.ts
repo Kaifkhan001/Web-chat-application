@@ -8,11 +8,11 @@ export declare class UserManagement {
     removeSession(connectionId: connectionId): void;
     getSession(connectionId: connectionId): UserSession | null;
     getSessionByUser(userId: UserId): UserSession[];
-    isOnline(userId: UserId): Set<string> | null;
+    isOnline(userId: UserId): boolean;
     onlineCount(): number;
     getFullUserMap(): Map<string, Set<string>>;
     getFullConnectionMap(): Map<string, UserSession>;
-    sendToUser(userId: UserId, payload: unknown): void;
+    sendToUser(userId: UserId, payload: string): void;
     allSession(): Iterable<UserSession>;
 }
 //# sourceMappingURL=UserManagement.d.ts.map

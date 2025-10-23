@@ -6,7 +6,7 @@ export declare class UserSession {
     readonly socket: WebSocket;
     isAlive: boolean;
     constructor(id: connectionId, userId: UserId, socket: WebSocket);
-    send(payload: unknown): void;
+    send(payload: string): void;
     close(code?: number, reason?: string): void;
 }
 //# sourceMappingURL=UserSession.d.ts.map
